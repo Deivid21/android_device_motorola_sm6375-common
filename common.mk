@@ -160,6 +160,7 @@ PRODUCT_PACKAGES += \
     init.qcom.early_boot.sh \
     init.qcom.post_boot.sh \
     init.qcom.sh \
+    init.qti.early_init.sh \
     init.mmi.charge_only.rc \
     init.mmi.chipset.rc \
     init.mmi.dalvik.rc \
