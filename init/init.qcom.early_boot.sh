@@ -59,10 +59,3 @@ if [ -w $vbfile ]; then
 else
     log -t DRM_BOOT -p w "file: '$vbfile' or perms doesn't exist"
 fi
-
-target=`getprop ro.board.platform`
-case "$target" in
-    "holi")
-        setprop vendor.media.target_variant "_holi"
-        ;;
-esac
